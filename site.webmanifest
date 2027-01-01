@@ -1,0 +1,14 @@
+{
+  "name": "Duskline Air: choose your seat by its view",
+  "short_name": "Duskline Air",
+  "description": "Sit in any seat of an open passenger jet and look out of its own window while the sun sets between Rome and Oslo. A concept website by Kawn, not a real airline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#F6F1EC",
+  "theme_color": "#F6F1EC",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
